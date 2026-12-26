@@ -1,0 +1,7 @@
+{
+  "author": "Popkov Timofey",
+  "language": "C++17",
+  "build": "g++ -O3 restoredFull.cpp -o restoredFull.exe",
+  "run": "restoredFull.exe",
+  "arg_template": ["--bmp", "{in}", "--keys", "{keys}", "--out", "{out}"]
+}
